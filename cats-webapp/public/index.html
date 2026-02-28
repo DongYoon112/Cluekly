@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cat Signal</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="orb orb-a"></div>
+    <div class="orb orb-b"></div>
+
+    <main class="shell">
+      <header>
+        <p class="eyebrow">Neighborhood Feline Watch</p>
+        <h1>Cat Signal</h1>
+        <p class="subtitle">A tiny web app dedicated to elite cats and their daily chaos.</p>
+      </header>
+
+      <section class="panel">
+        <div class="cat-face" aria-hidden="true">=^.^=</div>
+        <div>
+          <p id="catName" class="cat-name">Loading cat profile...</p>
+          <p id="catMeta" class="cat-meta"></p>
+          <p id="catFact" class="cat-fact"></p>
+        </div>
+      </section>
+
+      <section class="controls">
+        <button id="newCatButton" type="button">Summon Another Cat</button>
+      </section>
+
+      <section class="ticker-wrap">
+        <div id="ticker" class="ticker">Preparing live cat activity feed...</div>
+      </section>
+    </main>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>
